@@ -1,97 +1,97 @@
 # Technology Mapping
 
-**English** | [简体中文](README.zh-CN.md)
+**简体中文** | [English](README.en.md)
 
-**Trace who built what in frontier hard-tech — turn scattered papers, labs, and spin-offs into a clear technical lineage map.**
+**看懂硬科技赛道的真实脉络——把零散论文、实验室与创业公司串成一张可核验的技术源流图谱。**
 
-> **[Explore a Live Example: Robot Atlas →](https://alphamao1.github.io/robot-atlas/)** — 153 robotics & embodied-AI companies, 27 technology themes, and 350 verified lineage links built with this methodology.
+> **[在线交互案例：Robot Atlas 机器人图谱 →](https://alphamao1.github.io/robot-atlas/)** — 收录 153 家机器人与具身智能公司、27 个技术主题与 350 条核验关联。
 
 <p>
-  <img src="./examples/exhibit_02_tech_mapping.png" alt="Magnetic Confinement Fusion Technology Lineage Map" width="100%">
+  <img src="./examples/exhibit_02_tech_mapping.png" alt="磁约束核聚变技术源流图谱示例" width="100%">
 </p>
 
-*Example: Magnetic confinement fusion — tracing how teams spun out of MIT, national labs, and big-science facilities onto competing magnet and reactor routes.*
+*示例：磁约束核聚变赛道——看清各家创业团队从 MIT、国家实验室与大科学装置溢出后，如何分化出不同技术路线。*
 
-## Why This Exists
+## 为什么做这个工具
 
-When evaluating frontier hard-tech — fusion energy, robotics, brain-computer interfaces, neuromorphic chips, or quantum computing — **team fit is usually the single most important question**.
+看未来科技与硬科技项目时（核聚变、机器人、脑机接口、类脑芯片、量子计算等），**团队往往是最核心的判断**。
 
-What a team can build next is heavily shaped by what they actually built before. Their past lab, advisor, or engineering apparatus often explains **why they picked one technical route over another** — and where their company is likely to stand five years from now.
+一个团队未来能做什么，很大程度上取决于他们过去真正做过什么。他们出身哪座实验室、跟着谁做过工程装置，直接影响了**技术路线的选型与分化**，也往往决定了这家公司未来能站在产业链的什么位置。
 
-Funding news only gives you a flat list of startups. Putting the real picture together manually means days of jumping across Google Scholar, university pages, conference proceedings, and startup databases just to draw one brittle slide.
+但只看创投新闻，你只能拿到一份扁平的公司名单；如果靠人工去查，往往要在 Google Scholar、高校主页、学术会议和融资库之间来回翻找两三天，最后还只能画出一张难以更新的静态图。
 
-**Technology Mapping** turns that multi-day lookup into a structured, repeatable workflow:
+**Technology Mapping** 把这套硬科技行研方法沉淀为可复用的 AI 溯源与出图流程：
 
-- **Trace in both directions** — start from seminal papers and mother labs to see every spin-off, AND work backward from funded startups and founders to uncover their real academic and national-lab roots.
-- **See why technical routes split** — connect papers, mother labs/apparatuses, key people, and commercial companies on one map so route divergence and team pedigree are obvious at a glance.
-- **Flag gaps honestly instead of guessing** — if a founder's lineage cannot be verified from a real source, it is marked as an open node rather than filled in with AI guesswork.
-- **One map, two formats** — generate both a full-resolution **Research Atlas** for deep study and a clean **16:9 Swimlane Slide** ready for investment committee decks.
+- **双向溯源，不只顺藤摸瓜**——既从奠基论文与母体实验室正向追踪商业化溢出，也从近期融资公司与创始人反向追查真实师承、导师与母体工程装置。
+- **看清路线分化与团队匹配度**——把论文、实验室/大科学装置、关键人物与创业公司放到同一张图里，一眼判断谁是真正适合做这条路线的团队。
+- **查不到就诚实标注，绝不编造**——找不到一手公开出处的节点会被明确标为待核验孤立节点，而不是让 AI 脑补连线。
+- **一份数据，两种交付形态**——同时生成适合深度研究的全景图谱（Research Atlas），以及可直接放进投委会/行研报告的 **16:9 汇报泳道图**。
 
-## Quickstart
+## 快速开始
 
-### Use with Your AI Agent
+### 在 AI Agent 中使用
 
-Install the skill into Claude Code, Codex, Cursor, or any `SKILL.md`-compatible agent:
+支持 Claude Code、Codex、Cursor 等任意兼容 `SKILL.md` 的 Agent：
 
 ```bash
 npx skills add AlphaMao1/AlphaMao-technology-mapping
 ```
 
-Then ask your agent to map a frontier sector — for example:
+安装后直接告诉 Agent 你想研究的前沿赛道即可，例如：
 
-> *"Map the technical lineage and commercial spin-offs in magnetic confinement fusion, covering key mother labs, route branches, and both US and China teams."*
+> *“帮我梳理磁约束核聚变赛道的技术源流与商业化图谱，涵盖核心母体实验室、主要技术路线分化以及中美代表团队。”*
 
-### Public Examples in This Repo
+### 公开图谱样例
 
-- **[Robot Atlas (Interactive Web Demo)](https://alphamao1.github.io/robot-atlas/)** ([repo](https://github.com/AlphaMao1/robot-atlas)) — 153 companies, 27 themes, 350 links
-- [`examples/03_magnetic_confinement_fusion/`](examples/03_magnetic_confinement_fusion) — Magnetic confinement fusion lineage & commercialization
-- [`examples/04_brain_computer_interface/`](examples/04_brain_computer_interface) — Invasive vs. non-invasive BCI technical branches
-- [`examples/02_neuromorphic_computing/`](examples/02_neuromorphic_computing) — Neuromorphic computing labs and commercial spin-offs
+- **[Robot Atlas（在线交互图谱）](https://alphamao1.github.io/robot-atlas/)**（[源码仓库](https://github.com/AlphaMao1/robot-atlas)）——153 家公司、27 个技术主题、350 条关联
+- [`examples/03_magnetic_confinement_fusion/`](examples/03_magnetic_confinement_fusion) — 磁约束核聚变源流与商业化图谱
+- [`examples/04_brain_computer_interface/`](examples/04_brain_computer_interface) — 侵入式与非侵入式脑机接口路线分化
+- [`examples/02_neuromorphic_computing/`](examples/02_neuromorphic_computing) — 类脑计算实验室与商业化项目梳理
 
 ---
 
 ## For AI Agents & Developers
 
-### Verification Guardrails & Architecture
+### 核验纪律与工程架构
 
-1. **Orthogonal Strength vs. Confidence Axes**: Every edge separates `relation_strength` (`tier1 | tier2 | tier3` — how direct the technical lineage is) from `evidence_confidence` (`{level, score, source_refs}` — how verified the evidence is). Nodes or edges without `source_refs` are rejected; weak `tier3` citations remain in audit metadata and do not clutter rendered maps.
-2. **Three Hard-Tech Lineage Carriers**: Covers academic mentorship (OpenAlex + Wikidata P184), national labs and big-science apparatus spin-offs (`lab` / `spun_off`), and industry-academia serial entrepreneurship.
-3. **Single Canonical Data, Multiple Views**: All views (`overview`, `vc`, `genealogy`, `china`) render from one canonical `*.techmap.json` rather than duplicated deck copies. Wikidata lookups explicitly distinguish `not_found` from `network_error`.
+1. **关系强度与证据置信度正交隔离**：每条边分别记录 `relation_strength`（`tier1 | tier2 | tier3`，衡量技术传承直接程度）与 `evidence_confidence`（`{level, score, source_refs}`，衡量证据充分程度）。缺少 `source_refs` 的节点或边会被拒绝；弱引用（`tier3`）仅留作审计，不污染主图。
+2. **三类硬科技传承载体**：除学术师承（OpenAlex + Wikidata P184）外，同时覆盖大科学装置/母体实验室成建制溢出（`lab` / `spun_off`）与产学研连续创业。
+3. **单一真源多视图渲染**：`overview`、`vc`、`genealogy`、`china` 均由同一份 canonical `*.techmap.json` 筛选生成，避免不同汇报口径漂移；Wikidata 查询明确区分 `not_found` 与 `network_error`。
 
-### Standalone Python CLI
+### 独立运行 Python CLI
 
-Requires Python 3.10+, Graphviz, and Matplotlib (no paid API keys required — uses free OpenAlex and Wikidata endpoints, with offline local rendering):
+需要 Python 3.10+、Graphviz 与 Matplotlib（无需付费 API Key，OpenAlex 与 Wikidata 均使用公开免费接口，渲染完全本地运行）：
 
 ```bash
-# Structured academic & PhD advisor lookup (OpenAlex + Wikidata P184)
+# 结构化学术与师承查询（OpenAlex + Wikidata P184）
 python -X utf8 scripts/academic_lookup.py "Dennis Whyte" --inst MIT --topic fusion
 
-# Render full research atlas (Graphviz SVG + PNG visual QA)
+# 渲染全景研究图（Graphviz SVG + PNG 视觉冷读 QA）
 python -X utf8 scripts/render_techmap.py assets/techmap_data_template.json \
   --view overview \
   --output-svg output/demo.overview.svg \
   --qa-png output/demo.overview.qa.png
 
-# Render 16:9 executive swimlane slide (horizontal routes, vertical generations)
+# 渲染 16:9 汇报泳道图（横轴路线 / 纵轴代际）
 python -X utf8 scripts/render_techmap_slide.py assets/techmap_data_template.json \
   --view overview \
   --output-svg output/demo.overview.slide.svg \
   --qa-png output/demo.overview.slide.qa.png
 ```
 
-### Repository Layout
+### 仓库结构
 
-- `SKILL.md` — 6-stage agent tracing protocol and verification rules
-- `scripts/` — `academic_lookup.py`, `wikidata_client.py`, `render_techmap.py`, `render_techmap_slide.py`, and contract tests (`test_technology_mapping_contract.py`)
-- `references/` — Canonical JSON schema, connection-strength taxonomy, VC analysis framework, and visual spec
-- `examples/` — Public-domain lineage maps (fusion, BCI, neuromorphic computing)
+- `SKILL.md` — 完整六阶段 Agent 溯源协议与核验纪律
+- `scripts/` — `academic_lookup.py`、`wikidata_client.py`、`render_techmap.py`、`render_techmap_slide.py` 与契约测试 `test_technology_mapping_contract.py`
+- `references/` — Canonical JSON Schema、关系强度分级标准、VC 分析框架与视觉规范
+- `examples/` — 核聚变、脑机接口、类脑计算等公开研究图谱
 
-### FAQ
+### 常见问题（FAQ）
 
-- **Which agent hosts are supported?** Claude Code, OpenAI Codex, Cursor, Kiro, and standalone Python CLI execution.
-- **Does it require paid API keys?** No — OpenAlex and Wikidata use public free endpoints, and Graphviz/Matplotlib rendering runs locally.
-- **How does it prevent hallucinated advisor or spin-off links?** Validators enforce verifiable `source_refs` on every node and edge; unverified links are flagged as orphan nodes instead of silently fabricated.
+- **支持哪些宿主？** Claude Code、OpenAI Codex、Cursor、Kiro 以及独立 Python CLI。
+- **需要付费 API Key 吗？** 不需要，OpenAlex 与 Wikidata 均为公开免费接口，图谱渲染完全本地完成。
+- **如何避免 AI 编造师承或孵化关系？** 校验器强制要求每条边与节点具备可核验的 `source_refs`，无出处的节点会诚实保留为孤立节点供人工核验。
 
 ---
 
-Part of [investment-ai-lab](https://github.com/AlphaMao1/investment-ai-lab) · More open-source investment tools at [github.com/AlphaMao1](https://github.com/AlphaMao1) · [MIT License](LICENSE).
+隶属 [investment-ai-lab](https://github.com/AlphaMao1/investment-ai-lab) · 更多开源投研工具见 [github.com/AlphaMao1](https://github.com/AlphaMao1) · [MIT License](LICENSE)。
